@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Activity 2</title>
+</head>
+
+<body>
+    <p>A function can access variables defined inside the function:</p>
+    <button type="button" onclick="myFunction()">Click Me!</button>
+    <p id="result"></p>
+
+    <script>
+        var b = 57;
+        function myFunction() {
+            var a = 40;
+            document.getElementById("result").innerHTML = b - a;
+        }
+    </script>
+
+</body>
+
+</html>

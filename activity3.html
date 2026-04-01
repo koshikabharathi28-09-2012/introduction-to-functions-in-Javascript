@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Activity 3</title>
+</head>
+
+<body>
+    <center>
+        <h1 style="color: green;">Codingal Education</h1>
+        <p>Setting a default value to a function parameter.</p>
+        <p id="result"></p>
+
+        <script>
+            //Using modern default parameter
+            function myFunction(x, y = 25) {
+                return x * y;
+            }
+
+            document.getElementById("result").innerHTML = myFunction(6);
+        </script>
+    </center>
+</body>
+
+</html>
